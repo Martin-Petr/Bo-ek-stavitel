@@ -1,5 +1,5 @@
-id,nazev,autor,rok_vydani,dostupna
-1,Harry Potter a Kámen mudrců,J. K. Rowlingová,1997,ano
-2,Malý princ,Antoine de Saint-Exupéry,1943,ano
-3,"Děti, které přežily",Hana Ludvíková,2019,ano
-4,Pán prstenů: Společenstvo Prstenu,J. R. R. Tolkien,1954,ano
+id,nazev,autor,rok_vydani,dostupna,pocet_stran
+1,Harry Potter a Kámen mudrců,J. K. Rowlingová,1997,ano,223
+2,Malý princ,Antoine de Saint-Exupéry,1943,ano,93
+3,"Děti, které přežily",Hana Ludvíková,2019,ano,208
+4,Pán prstenů: Společenstvo Prstenu,J. R. R. Tolkien,1954,ano,423
